@@ -1,7 +1,8 @@
 // db.js
 const mongoose = require('mongoose');
 require('./locations')
-const dbURI = 'mongodb://localhost/Loc8r';
+const dbURI = 'mongodb+srv://23eg107b44_db_user:Test123%21@cluster.5ymbwnq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster';
+
 
 // Connect to MongoDB
 mongoose.connect(dbURI);
