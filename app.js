@@ -1,4 +1,4 @@
-//Palash Rupani 23EG107B44
+
 
 
 const express = require('express');
@@ -7,7 +7,9 @@ const cookieParser = require('cookie-parser');
 const logger = require('morgan');
 
 // Connect to MongoDB
+require('dotenv').config();
 require('./app_server/models/db');
+
 
 const indexRouter = require('./app_server/routes/index');
 const usersRouter = require('./app_server/routes/users');
